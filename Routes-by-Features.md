@@ -39,7 +39,7 @@ FEATURES
 - `POST` `/api/friends` : add friend
 - `DELETE` `/api/friends/:friend_id` : delete friend
  
-# F5: PAYMENT METHODS
+# F4: PAYMENT METHODS
 ### Frontend
 /pay_method
 
