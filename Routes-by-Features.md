@@ -49,12 +49,3 @@ FEATURES
 - `POST` `/api/friends` : add friend
 - `DELETE` `/api/friends/:friend_id` : delete friend
  
-# F5: PAYMENT METHODS
-### Frontend
-/pay_method
-
-### Backend
-- `GET` `/api/payments` : list of payment methods
-- `POST` `/api/payments` : add a new payment method
-- `PUT` `/api/payments/:payment_id` : update payment method
-- `DELETE` `/api/payments/:payment_id` : delete payment method
