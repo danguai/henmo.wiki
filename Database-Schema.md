@@ -16,7 +16,8 @@
  | payer_id | integer | not null, foreign key | 
  | request_chickens | integer | not null | 
  | message | string | not null | 
-- requester_id & payer_id references users.id
+- requester_id references Users Table `users.id`
+- payer_id references Users Table `users.id`
 
 ## `Incoming`
  | column name | data type | details | 
