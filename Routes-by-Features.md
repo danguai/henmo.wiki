@@ -8,7 +8,7 @@ FEATURES
 - `POST` `/api/users` : signup
 - `GET` `/api/users/logout` : logout
 
-# F1: OUTGOING Payments `PAY`
+# F1: OUTGOING PAYMENTS `PAY`
 ### Frontend
 /outgoing & /outgoing/:out_id
 
@@ -19,7 +19,7 @@ FEATURES
 - `PUT` `/api/outgoing/:out_id` : update an outgoing transaction
 - `DELETE` `/api/outgoing/:out_id` : cancel outgoing transaction
 
-# F2: INCOMING Payments `REQUEST`
+# F2: INCOMING PAYMENTS `REQUEST`
 ### Frontend
 /incoming & /incoming/:in_id
 
