@@ -33,6 +33,14 @@
 - receiver_id references Users Table `users.id`
 - payer_id references Users Table `users.id`
 
+## `Funds`
+ | column name | data type | details | 
+| ----------- | ----------- | ----------- |
+ | id | integer | not null, primary key, increment | 
+ | user_id | integer | not null, foreign key | 
+ | amount | integer | not null | 
+- user_id references Users Table `users.id`
+
 ## `Friends`
  | column name | data type | details | 
 | ----------- | ----------- | ----------- |
