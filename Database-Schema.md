@@ -55,8 +55,6 @@
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
  | user_id | integer | not null, foreign key | 
- | chickens | select | not null | 
- | dogs | select | not null | 
- | cats | select | not null | 
+ | methods | select | not null | 
 - user_id references Users Table `users.id`
 
