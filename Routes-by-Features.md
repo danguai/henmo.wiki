@@ -30,17 +30,7 @@ FEATURES
 - `PUT` `/api/incoming/:in_id` : update an incoming transaction
 - `DELETE` `/api/incoming/:in_id` : cancel incoming transaction
 
-# F3: CHICKENS
-### Frontend
-/funds
-
-### Backend
-- `GET` `/api/funds/` : how many chickens are in the account
-- `POST` `N/A`
-- `PUT` `/api/funds/` : update how many chickens are in the account
-- `DELETE` `N/A`
-
-# F4: FRIENDS
+# F3: FRIENDS
 ### Frontend
 /friends
 
@@ -55,6 +45,6 @@ FEATURES
 
 ### Backend
 - `GET` `/api/payments` : list of payment methods
-- `POST` `/api/payments` : add new payment method (birds) 
-- `PUT` `/api/payments/:payment_id` : update payment method (birds) 
-- `DELETE` `/api/payment/:payment_id` : delete payment method (birds) 
+- `POST` `/api/payments` : add a new payment method
+- `PUT` `/api/payments/:payment_id` : update payment method
+- `DELETE` `/api/payments/:payment_id` : delete payment method
