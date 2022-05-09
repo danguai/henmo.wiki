@@ -1,6 +1,6 @@
 FEATURES
 
-# Feature 0: USER AUTH
+# Feature 0 : USER AUTH
 ### Frontend
 /login & /signup
 ### Backend
@@ -8,7 +8,7 @@ FEATURES
 - `POST` `/api/users` : signup
 - `GET` `/api/users/logout` : logout
 
-# Feature 1 : TRANSACTIONS - OUTGOING (PAY)
+# Feature 1 : TRANSACTIONS `OUTGOING (PAY)`
 ### Frontend
 /outgoing & /outgoing/:out_id
 
