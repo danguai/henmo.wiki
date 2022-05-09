@@ -1,11 +1,10 @@
 FEATURES
 
-Feature 0: USER AUTH
-
-Frontend
+# Feature 0: USER AUTH
+### Frontend
 /login & /signup
 
-Backend
+### Backend
 POST => /api/session => login
 POST => /api/users => signup
 GET => /api/users/logout => logout
