@@ -15,7 +15,7 @@
  | id | integer | not null, primary key, increment | 
  | requester_id | integer | not null, foreign key | 
  | payer_id | integer | not null, foreign key | 
- | request_chickens | integer | not null | 
+ | request_funds | integer | not null | 
  | message | string | not null | 
 - requester_id references Users Table `users.id`
 - payer_id references Users Table `users.id`
@@ -26,7 +26,7 @@
  | id | integer | not null, primary key, increment | 
  | payer_id | integer | not null, foreign key | 
  | receiver_id | integer | not null, foreign key | 
- | pay_chickens | integer | not null | 
+ | pay_funds | integer | not null | 
  | message | string | not null | 
 - receiver_id references Users Table `users.id`
 - payer_id references Users Table `users.id`
@@ -45,6 +45,6 @@
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
  | user_id | integer | not null, foreign key | 
- | type_of | select | not null | 
+ | type_of_fund | select | not null | 
 - user_id references Users Table `users.id`
 
