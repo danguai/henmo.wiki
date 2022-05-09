@@ -7,6 +7,7 @@
  | firstName | string | not null | 
  | lastName | string | not null | 
  | email | string | not null, unique | 
+ | funds | integer | not null | 
 
 ## `Outgoing`
  | column name | data type | details | 
@@ -27,7 +28,8 @@
  | receiver_id | integer | not null, foreign key | 
  | pay_chickens | integer | not null | 
  | message | string | not null | 
-- payer_id & receiver_id references users.id
+- receiver_id references Users Table `users.id`
+- payer_id references Users Table `users.id`
 
 ## `Friends`
  | column name | data type | details | 
@@ -35,4 +37,14 @@
  | id | integer | not null, primary key, increment | 
  | user_id | integer | not null, foreign key | 
  | friend_id | integer | not null, foreign key | 
-- user_id & friends_id references users.id
+- user_id references Users Table `users.id`
+- friend_id references Users Table `users.id`
+
+## `Payment Method`
+ | column name | data type | details | 
+| ----------- | ----------- | ----------- |
+ | id | integer | not null, primary key, increment | 
+ | user_id | integer | not null, foreign key | 
+ | type_of | select | not null | 
+- user_id references Users Table `users.id`
+
