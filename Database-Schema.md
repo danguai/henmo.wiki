@@ -31,4 +31,4 @@
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
  | user_id | integer | not null, foreign key | 
- | chickens | integer | not null | 
+ | friend_id | integer | not null, foreign key | 
