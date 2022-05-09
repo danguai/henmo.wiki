@@ -15,7 +15,6 @@
  | requester_id | integer | not null, foreign key | 
  | payer_id | integer | not null, foreign key | 
  | request_funds | integer | not null | 
- | fund_type | string | not null | 
  | message | string | not null | 
 - requester_id references Users Table `users.id`
 - payer_id references Users Table `users.id`
@@ -27,7 +26,6 @@
  | payer_id | integer | not null, foreign key | 
  | receiver_id | integer | not null, foreign key | 
  | pay_funds | integer | not null | 
- | fund_type | string | not null | 
  | message | string | not null | 
 - receiver_id references Users Table `users.id`
 - payer_id references Users Table `users.id`
@@ -48,12 +46,3 @@
  | friend_id | integer | not null, foreign key | 
 - user_id references Users Table `users.id`
 - friend_id references Users Table `users.id`
-
-## `Payment Method`
- | column name | data type | details | 
-| ----------- | ----------- | ----------- |
- | id | integer | not null, primary key, increment | 
- | user_id | integer | not null, foreign key | 
- | methods | select | not null | 
-- user_id references Users Table `users.id`
-
