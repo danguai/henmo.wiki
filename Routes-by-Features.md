@@ -37,7 +37,7 @@ FEATURES
 ### Backend
 - `GET` `/api/funds` : total funds
 - `POST` `N/A`
-- `PUT` `/api/friends` : update funds
+- `PUT` `/api/funds` : update funds
 - `DELETE` `N/A`
  
 # F4: FRIENDS
