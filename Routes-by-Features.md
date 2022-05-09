@@ -3,7 +3,6 @@ FEATURES
 # Feature 0: USER AUTH
 ### Frontend
 /login & /signup
-
 ### Backend
 POST => /api/session => login
 POST => /api/users => signup
