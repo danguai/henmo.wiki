@@ -4,9 +4,9 @@ FEATURES
 ### Frontend
 /login & /signup
 ### Backend
-- `POST` : `/api/session` <login>
-- `POST` : `/api/users` >  signup
-- `GET` : `/api/users/logout` > logout
+- `POST` `/api/session` : login
+- `POST` `/api/users` : signup
+- `GET` `/api/users/logout` : logout
 
 Feature 1 : TRANSACTIONS - OUTGOING (PAY)
 Frontend
