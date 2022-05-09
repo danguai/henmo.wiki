@@ -8,7 +8,7 @@ FEATURES
 - `POST` `/api/users` : signup
 - `GET` `/api/users/logout` : logout
 
-# F1: TRANSACTIONS OUTGOING `PAY`
+# F1: OUTGOING CHICKENS `PAY`
 ### Frontend
 /outgoing & /outgoing/:out_id
 
@@ -19,7 +19,7 @@ FEATURES
 - `PUT` `/api/outgoing/:out_id` : update an outgoing transaction
 - `DELETE` `/api/outgoing/:out_id` : cancel outgoing transaction
 
-# F2: TRANSACTIONS - INCOMING `REQUEST`
+# F2: INCOMING CHICKENS `REQUEST`
 ### Frontend
 /incoming & /incoming/:in_id
 
@@ -30,27 +30,17 @@ FEATURES
 - `PUT` `/api/incoming/:in_id` : update an incoming transaction
 - `DELETE` `/api/incoming/:in_id` : cancel incoming transaction
 
-# F3: FUNDS
+# F3: CHICKENS
 ### Frontend
 /funds
 
 ### Backend
-- `GET` `/api/funds/` : how much money is in the account
+- `GET` `/api/funds/` : how many chickens are in the account
 - `POST` `N/A`
-- `PUT` `/api/funds/` : update how much money is in the account
+- `PUT` `/api/funds/` : update how many chickens are in the account
 - `DELETE` `N/A`
 
-# F4: PAYMENT METHODS
-### Frontend
-/pay_method
-
-### Backend
-- `GET` `/api/payments` : list of payment methods
-- `POST` `/api/payments` : add new payment method (Fake Hen Credit Card) 
-- `PUT` `/api/payments/:payment_id` : update payment method (Fake Hen Credit Card) 
-- `DELETE` `/api/payment/:payment_id` : delete payment method (Fake Hen Credit Card) 
-
-# F5: FRIENDS
+# F4: FRIENDS
 ### Frontend
 /friends
 
@@ -59,3 +49,12 @@ FEATURES
 - `POST` `/api/friends` : add friend
 - `DELETE` `/api/friends/:friend_id` : delete friend
  
+# F5: PAYMENT METHODS
+### Frontend
+/pay_method
+
+### Backend
+- `GET` `/api/payments` : list of payment methods
+- `POST` `/api/payments` : add new payment method (birds) 
+- `PUT` `/api/payments/:payment_id` : update payment method (birds) 
+- `DELETE` `/api/payment/:payment_id` : delete payment method (birds) 
