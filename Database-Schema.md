@@ -37,7 +37,7 @@
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
  | user_id | integer | not null, foreign key | 
- | amount | integer | not null | 
+ | amount | integer | not null |
 - user_id references Users Table `users.id`
 
 ## `Friends`
