@@ -30,16 +30,7 @@ FEATURES
 - `PUT` `/api/incoming/:in_id` : update an incoming transaction
 - `DELETE` `/api/incoming/:in_id` : cancel incoming transaction
 
-# F3: FRIENDS
-### Frontend
-/friends
-
-### Backend
-- `GET` `/api/friends` : list of friends
-- `POST` `/api/friends` : add friend
-- `DELETE` `/api/friends/:friend_id` : delete friend
- 
-# F4: FUNDS
+# F3: FUNDS
 ### Frontend
 /funds
 
@@ -48,6 +39,15 @@ FEATURES
 - `POST` `N/A`
 - `PUT` `/api/friends` : add friend
 - `DELETE` `N/A`
+ 
+# F4: FRIENDS
+### Frontend
+/friends
+
+### Backend
+- `GET` `/api/friends` : list of friends
+- `POST` `/api/friends` : add friend
+- `DELETE` `/api/friends/:friend_id` : delete friend
  
 # F5: PAYMENT METHODS
 ### Frontend
