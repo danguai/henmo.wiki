@@ -8,7 +8,18 @@ FEATURES
 - `POST` `/api/users` : signup
 - `GET` `/api/users/logout` : logout
 
-# F1: INCOMING PAYMENTS `REQUEST`
+# F1: OUTGOING PAYMENTS `PAY`
+### Frontend
+/outgoing & /outgoing/:out_id
+
+### Backend
+- `GET` `/api/outgoing` : list of outgoing transactions
+- `GET` `/api/outgoing/:out_id` : get one outgoing transaction
+- `POST` `/api/outgoing` : create a new outgoing transaction
+- `PUT` `/api/outgoing/:out_id` : update an outcoming transaction
+- `DELETE` `/api/outgoing/:out_id` : cancel outgoing transaction
+
+# F2: INCOMING PAYMENTS `REQUEST`
 ### Frontend
 /incoming & /incoming/:in_id
 
@@ -18,17 +29,6 @@ FEATURES
 - `POST` `/api/incoming` : create a new incoming transaction
 - `PUT` `/api/incoming/:in_id` : update an incoming transaction
 - `DELETE` `/api/incoming/:in_id` : cancel incoming transaction
-
-# F2: OUTGOING PAYMENTS `PAY`
-### Frontend
-/outgoing & /outgoing/:out_id
-
-### Backend
-- `GET` `/api/outgoing` : list of outgoing transactions
-- `GET` `/api/outgoing/:out_id` : get one outgoing transaction
-- `POST` `/api/outgoing` : create a new outgoing transaction
-- `PUT` `N/A`
-- `DELETE` `/api/outgoing/:out_id` : cancel outgoing transaction
 
 # F3: FUNDS
 ### Frontend
