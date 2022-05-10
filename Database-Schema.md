@@ -23,7 +23,6 @@
  | id | integer | not null, primary key, increment | 
  | outgoing_id | integer | not null, foreign key, ref `Outgoings` | 
  | user_id | integer | not null, foreign key, ref `Users` | 
- | title | string | not null | 
  | message | string | not null | 
 
 ## `Friends`
