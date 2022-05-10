@@ -1,9 +1,6 @@
 # HENMO LOGO
 ![henmo-logo-color](https://user-images.githubusercontent.com/87240318/167636941-e3d6e24e-da11-4d2c-8e8e-7ff3353cc8dc.png)
 
-# COLOR PALETTE
-![color palette](https://user-images.githubusercontent.com/87240318/167637410-8830e0db-dd02-477e-9f19-daa18d41167b.png)
-
 # SPLASHPAGE
 ![splashpage](https://user-images.githubusercontent.com/87240318/167656583-28bf19c8-58b7-4237-a5d8-2c46dbb0573b.png)
 
@@ -31,3 +28,5 @@
 # PENDING INCOMING
 ![pending incoming](https://user-images.githubusercontent.com/87240318/167652458-398d8e38-75f2-4116-b354-4013a72172f4.png)
 
+# COLOR PALETTE
+![color palette](https://user-images.githubusercontent.com/87240318/167637410-8830e0db-dd02-477e-9f19-daa18d41167b.png)
