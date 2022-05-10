@@ -4,6 +4,9 @@
 # COLOR PALETTE
 ![color palette](https://user-images.githubusercontent.com/87240318/167637410-8830e0db-dd02-477e-9f19-daa18d41167b.png)
 
+# SPLASHPAGE
+![splashpage](https://user-images.githubusercontent.com/87240318/167656583-28bf19c8-58b7-4237-a5d8-2c46dbb0573b.png)
+
 # LOGIN
 ![login](https://user-images.githubusercontent.com/87240318/167652222-ddf7ab4a-e7e1-4021-9a7e-c6cb57db8d68.png)
 
