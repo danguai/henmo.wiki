@@ -30,7 +30,7 @@
 
 # F3: FRIENDS
 ### Frontend
-/friends
+/friends & /friends/:friend_id
 
 ### Backend
 - `GET` `/api/friends` : list of friends
