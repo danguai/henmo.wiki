@@ -2,7 +2,6 @@
  | column name | data type | details | 
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
- | username | string | not null, unique | 
  | password | string | not null | 
  | firstName | string | not null | 
  | lastName | string | not null | 
