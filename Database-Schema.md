@@ -32,5 +32,6 @@
  | user_id | integer | not null, foreign key, ref `Users` | 
  | friend_id | integer | not null, foreign key, ref `Users` | 
 
-![Screen Shot 2022-05-10 at 1 00 52 PM](https://user-images.githubusercontent.com/87240318/167683156-6e16b061-ce24-4844-ba68-feffdefdb7e1.png)
+![Screen Shot 2022-05-10 at 1 32 13 PM](https://user-images.githubusercontent.com/87240318/167688204-7338e14b-6bc1-4b92-9298-ede58cac3428.png)
+
 
