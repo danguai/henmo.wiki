@@ -15,30 +15,16 @@
  | payer_id | integer | not null, foreign key, ref `Users` | 
  | request_funds | integer | not null | 
  | message | string | not null | 
-
-## `Incoming`
- | column name | data type | details | 
-| ----------- | ----------- | ----------- |
- | id | integer | not null, primary key, increment | 
- | payer_id | integer | not null, foreign key, ref `Users` | 
- | receiver_id | integer | not null, foreign key, ref `Users` | 
- | paid_funds | integer | not null | 
- | message | string | not null | 
-
-## `Paid`
- | column name | data type | details | 
-| ----------- | ----------- | ----------- |
- | id | integer | not null, primary key, increment | 
- | outgoing_id | integer | not null, foreign key, ref `Outgoing` | 
- | incoming_id | integer | not null, foreign key, ref `Incoming` | 
  | paid | boolean | not null | 
 
-## `Funds`
+## `Comments`
  | column name | data type | details | 
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
+ | outgoing_id | integer | not null, foreign key, ref `Outgoings` | 
  | user_id | integer | not null, foreign key, ref `Users` | 
- | amount | integer | not null |
+ | title | string | not null | 
+ | message | string | not null | 
 
 ## `Friends`
  | column name | data type | details | 
@@ -46,4 +32,6 @@
  | id | integer | not null, primary key, increment | 
  | user_id | integer | not null, foreign key, ref `Users` | 
  | friend_id | integer | not null, foreign key, ref `Users` | 
+
+![Screen Shot 2022-05-10 at 1 00 52 PM](https://user-images.githubusercontent.com/87240318/167683156-6e16b061-ce24-4844-ba68-feffdefdb7e1.png)
 
