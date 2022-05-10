@@ -79,11 +79,11 @@
 - N/A
 
 ## Friends
-### Create Friends
-- I can add users to mty list of friends
-### Read Funds
+### Create Friend
+- I can add users to my list of friends
+### Read Friends
 - I can see a list of all my friends.
-### Update Funds
+### Update Friend
 - N/A
-### Delete Funds
+### Delete Friend
 - I can unfriend a friend.
