@@ -88,7 +88,7 @@
 
 ## Friends
 ### Create Friends
-- I can add users to mty list of friends
+- I can add users to my list of friends
 ### Read Funds
 - I can see a list of all my friends.
 ### Update Funds
