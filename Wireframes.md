@@ -11,7 +11,7 @@
 ![signup](https://user-images.githubusercontent.com/87240318/167652256-1a9ad987-34db-44ab-8798-159430873656.png)
 
 # DASHBOARD
-![dashboard](https://user-images.githubusercontent.com/87240318/167652282-5074e796-94c3-47dd-a739-22fc81eb07dd.png)
+![dashboard](https://user-images.githubusercontent.com/87240318/167693267-6062a730-4dd2-4c9a-84c0-22607ee21eca.png)
 
 # PAYMENTS
 ![payment outgoing](https://user-images.githubusercontent.com/87240318/167693101-3b7a413a-64fd-42ee-9232-ac9393b8329a.png)
