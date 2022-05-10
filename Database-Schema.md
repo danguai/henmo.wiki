@@ -7,7 +7,7 @@
  | lastName | string | not null | 
  | email | string | not null, unique | 
 
-## `Outgoing`
+## `Outgoings`
  | column name | data type | details | 
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
