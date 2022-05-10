@@ -1,31 +1,30 @@
 # HENMO LOGO
 ![henmo-logo-color](https://user-images.githubusercontent.com/87240318/167636941-e3d6e24e-da11-4d2c-8e8e-7ff3353cc8dc.png)
 
-
 # COLOR PALETTE
 ![color palette](https://user-images.githubusercontent.com/87240318/167637410-8830e0db-dd02-477e-9f19-daa18d41167b.png)
 
 # LOGIN
-![login](https://user-images.githubusercontent.com/87240318/167637472-d0be8194-7182-433e-b657-d25133521526.png)
+![login](https://user-images.githubusercontent.com/87240318/167652222-ddf7ab4a-e7e1-4021-9a7e-c6cb57db8d68.png)
 
 # SIGNUP
-![signup](https://user-images.githubusercontent.com/87240318/167637524-3a71bc95-caed-417c-9913-d81cc82db5ff.png)
+![signup](https://user-images.githubusercontent.com/87240318/167652256-1a9ad987-34db-44ab-8798-159430873656.png)
 
 # DASHBOARD
-![dashboard](https://user-images.githubusercontent.com/87240318/167637543-1c030cca-c6c6-4f78-983c-20ca27d21062.png)
+![dashboard](https://user-images.githubusercontent.com/87240318/167652282-5074e796-94c3-47dd-a739-22fc81eb07dd.png)
 
 # PAYMENTS
-![payments](https://user-images.githubusercontent.com/87240318/167637718-5b1d9d54-6359-4431-af09-49eaadfd14b2.png)
+![payments](https://user-images.githubusercontent.com/87240318/167652302-4e58bbe7-05c2-44ca-9a49-8f909373d246.png)
 
 # PAYMENTS OUTGOING
-![pending outgoing](https://user-images.githubusercontent.com/87240318/167637766-e897cce0-5ff1-4843-b041-a8a7ac4b714f.png)
+![payment send](https://user-images.githubusercontent.com/87240318/167652391-c13447c5-5bee-426d-8f8e-0972df9f2d3d.png)
 
 # PAYMENTS INCOMING
-![pending incoming](https://user-images.githubusercontent.com/87240318/167637812-7aa367ec-c139-407f-9453-6518ea53edf8.png)
+![payment request](https://user-images.githubusercontent.com/87240318/167652431-880271a9-a534-4db7-b9e2-d30b0bcc7960.png)
 
 # PENDING OUTGOING
-![pending outgoing](https://user-images.githubusercontent.com/87240318/167637862-1117fb63-b119-4e53-b89a-fda8f90ed6be.png)
+![pending outgoing](https://user-images.githubusercontent.com/87240318/167652324-2a6d9b86-63de-433e-a8fc-46f38b9db6ac.png)
 
 # PENDING INCOMING
-![pending incoming](https://user-images.githubusercontent.com/87240318/167637905-35a9115e-bdbb-4680-be5a-977a1fca90c5.png)
+![pending incoming](https://user-images.githubusercontent.com/87240318/167652458-398d8e38-75f2-4116-b354-4013a72172f4.png)
 
