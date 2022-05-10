@@ -12,12 +12,10 @@
  | column name | data type | details | 
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
- | requester_id | integer | not null, foreign key | 
- | payer_id | integer | not null, foreign key | 
+ | requester_id | integer | not null, foreign key, references `Users` | 
+ | payer_id | integer | not null, foreign key, references `Users` | 
  | request_funds | integer | not null | 
  | message | string | not null | 
-- requester_id references Users Table `users.id`
-- payer_id references Users Table `users.id`
 
 ## `Incoming`
  | column name | data type | details | 
