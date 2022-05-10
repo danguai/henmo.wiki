@@ -1,5 +1,3 @@
-FEATURES
-
 # F0: USER AUTH
 ### Frontend
 /login & /signup
@@ -16,31 +14,21 @@ FEATURES
 - `GET` `/api/outgoing` : list of outgoing transactions
 - `GET` `/api/outgoing/:out_id` : get one outgoing transaction
 - `POST` `/api/outgoing` : create a new outgoing transaction
-- `PUT` `/api/outgoing/:out_id` : update an outcoming transaction
+- `PUT` `/api/outgoing/:out_id` : update an outgoing transaction
 - `DELETE` `/api/outgoing/:out_id` : cancel outgoing transaction
 
-# F2: INCOMING PAYMENTS `REQUEST`
+# F2: COMMENTS
 ### Frontend
-/incoming & /incoming/:in_id
+/comments & /comments/:comment_id
 
 ### Backend
-- `GET` `/api/incoming` : list of incoming transactions
-- `GET` `/api/incoming/:in_id` : get one incoming transaction
-- `POST` `/api/incoming` : create a new incoming transaction
-- `PUT` `/api/incoming/:in_id` : update an incoming transaction
-- `DELETE` `/api/incoming/:in_id` : cancel incoming transaction
+- `GET` `/api/comments` : list of comments
+- `GET` `/api/comments/:comment_id` : get one comment
+- `POST` `/api/comments` : create a new comment
+- `PUT` `/api/comments/:comment_id` : update a comment
+- `DELETE` `/api/comments/:comment_id` : cancel a comment
 
-# F3: FUNDS
-### Frontend
-/funds
-
-### Backend
-- `GET` `/api/funds` : total funds
-- `POST` `N/A`
-- `PUT` `/api/funds` : update funds
-- `DELETE` `N/A`
- 
-# F4: FRIENDS
+# F3: FRIENDS
 ### Frontend
 /friends
 
