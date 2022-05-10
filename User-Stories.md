@@ -23,55 +23,63 @@
 
 ## Outgoing Payments - PAY
 ### Create Outgoing Payment
-- As an authorized user ( logged in ) I can create a new payment.
-  * I have access to a form to create a new payment.
+- As an authorized user ( logged in ) I can create a new outgoing payment.
+  * I have access to a form to create a new outgoing payment.
   * I can choose the amount to pay, and a small description of what the payment is about.
   * Upon form submission, I'm redirected to the confirmation page where I can update the request or cancel it.
     * After confirmation page, I’m redirected to home page.
 ### Read Outgoing Payments
-- As an authorized user ( logged in ) I can read all my transactions on the home page.
-  * On my list of transactions, the difference between incoming and outgoing is obvious
+- As an authorized user ( logged in ) I can read all my approved transactions on the home page.
+  * If the transaction has been approved, it shows in the home page
+  * If the transaction is waiting for approval, it shows in a tab: pending > outgoing.
     * Each transaction has a confirmation button.
+    * Each transaction has to be confirmed before moving to home page.
+  * On my list of transactions (approved transactions) the difference between incoming and outgoing is obvious    
 ### Read Outgoing Payment
-- As an authorized user ( logged in ) I can click on any payment on my home page, a modal is open showing information about the payment, with a confirmation button.
+- As an authorized user ( logged in ) I can click on any payment on my home page, a modal is open showing information about the payment.
+- As an authorized user ( logged in ) I can click on any outgoing payment in my pending tab, a modal is open showing information about the payment and a confirmation button.
 ### Updating Outgoing Payment
-- As an authorized user ( logged in ) I can update a payment made by me, in the confirmation modal.
-  * I can click out of the modal and I can see my home page, with all transaction on it.
-  * If I click on the confirmation button of an outgoing payment the payment is not editable anymore.
-### Delete (CANCEL) Outgoing Payment
-- I can delete any payment that I have created.
+- As an authorized user ( logged in ) I can update an outgoing payment in the pending tab before being approved by the receiver.
+- If I click on the confirmation button of an incoming payment, the payment will not be editable anymore by their owner.
+### Delete Outgoing Payment
+- I can delete any outgoing payment in the pending tab before being approved by the receiver.
   * If I click delete, a confirmation modal pops up.
     - clicking the yes button will delete the payment
     - clicking the no button will cancel the operation
 
 ## Incoming Payments - REQUEST
 ### Create Incoming Payment
-- As an authorized user ( logged in ) I can create a new payment request.
-  * I have access to a form to create a new payment request.
-  * I can choose the amount to get pay, and a small description of what the requested payment is about.
+- As an authorized user ( logged in ) I can create a new incoming payment.
+  * I have access to a form to create a new incoming payment.
+  * I can choose the amount to pay, and a small description of what the payment is about.
   * Upon form submission, I'm redirected to the confirmation page where I can update the request or cancel it.
     * After confirmation page, I’m redirected to home page.
 ### Read Incoming Payments
-- As an authorized user ( logged in ) I can read all my transactions on the home page.
-  * On my list of transactions, the difference between incoming and outgoing is obvious
+- As an authorized user ( logged in ) I can read all my approved transactions on the home page.
+  * If the transaction has been approved, it shows in the home page
+  * If the transaction is waiting for approval, it shows in a tab: pending > incoming.
     * Each transaction has a confirmation button.
+    * Each transaction has to be confirmed before moving to home page.
+  * On my list of transactions (approved transactions) the difference between incoming and outgoing is obvious    
 ### Read Incoming Payment
-- As an authorized user ( logged in ) I can click on any payment on my home page, a modal is open showing information about the payment, with a confirmation button.
+- As an authorized user ( logged in ) I can click on any payment on my home page, a modal is open showing information about the payment.
+- As an authorized user ( logged in ) I can click on any incoming payment in my pending tab, a modal is open showing information about the payment and a confirmation button.
 ### Updating Incoming Payment
-- As an authorized user ( logged in ) I can update a payment request made by me, in the confirmation modal.
-  * I can click out of the modal and I can see my home page, with all transaction on it.
-  * If I click on the confirmation button the requested payment the creator of the request can’t edit it.
-### Delete (CANCEL) Incoming Payment
-- I can delete any requested payment that I have created.
+- As an authorized user ( logged in ) I can update an incoming payment in the pending tab before being approved by the payer.
+- If I click on the confirmation button of an incoming payment, the payment will not be editable anymore.
+### Delete Incoming Payment
+- I can delete any incoming payment in the pending tab before being approved by the payer.
   * If I click delete, a confirmation modal pops up.
     - clicking the yes button will delete the payment
     - clicking the no button will cancel the operation
+
 
 ## Funds
 ### Create Funds
 - N/A
 ### Read Funds
 - I can read the total funds in my account.
+  * Funds always start at 0
 ### Update Funds
 - I can update total funds in my account. It can’t never go bellow 0.
   * If I try to do a transaction higher than the funds in the account, it will be rejected.
@@ -79,11 +87,11 @@
 - N/A
 
 ## Friends
-### Create Friend
-- I can add users to my list of friends
-### Read Friends
+### Create Friends
+- I can add users to mty list of friends
+### Read Funds
 - I can see a list of all my friends.
-### Update Friend
+### Update Funds
 - N/A
-### Delete Friend
+### Delete Funds
 - I can unfriend a friend.
