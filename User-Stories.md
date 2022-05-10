@@ -53,7 +53,7 @@
 - As an authorized user ( logged in ) I can create a new comment after a payment has been approved.
   * I have access to a form to create a new comment.
     * I can add a title and a message to the comment.
-### Read all Comment
+### Read all Comments
 - As an authorized user ( logged in ) I can read all comments in each payment.
 ### Update a Comment
 - As an authorized user ( logged in ) I can update any comment that I am the owner.
