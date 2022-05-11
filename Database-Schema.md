@@ -12,7 +12,7 @@
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
  | receiver_id | integer | not null, foreign key, ref `Users` | 
- | request_funds | integer | not null | 
+ | pay_funds | integer | not null | 
  | message | string | not null | 
  | paid | boolean | not null | 
 
