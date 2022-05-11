@@ -11,8 +11,8 @@
  | column name | data type | details | 
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
- | requester_id | integer | not null, foreign key, ref `Users` | 
  | payer_id | integer | not null, foreign key, ref `Users` | 
+ | receiver_id | integer | not null, foreign key, ref `Users` | 
  | request_funds | integer | not null | 
  | message | string | not null | 
  | paid | boolean | not null | 
