@@ -22,5 +22,8 @@
 # COMMENTS
 ![comments](https://user-images.githubusercontent.com/87240318/167693186-e3be670f-9e46-48e3-9e52-58842ddeef0d.png)
 
+# 404
+![404](https://user-images.githubusercontent.com/87240318/172960503-8603aaa0-df9a-48de-bf44-e3936428df55.png)
+
 # COLOR PALETTE
 ![color palette](https://user-images.githubusercontent.com/87240318/167637410-8830e0db-dd02-477e-9f19-daa18d41167b.png)
